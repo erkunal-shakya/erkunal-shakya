@@ -1,5 +1,17 @@
 ![Kunal Shakya, Senior Magento 2 and Adobe Commerce Developer](./banner.svg)
 
+<p>
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/magento/magento-original.svg" alt="Magento" title="Magento" width="64" height="64" align="middle">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/php/php-original.svg" alt="PHP" title="PHP" width="44" height="44" align="middle">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="44" height="44" align="middle">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/graphql/graphql-plain.svg" alt="GraphQL" title="GraphQL" width="44" height="44" align="middle">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="44" height="44" align="middle">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/jquery/jquery-original.svg" alt="jQuery" title="jQuery" width="44" height="44" align="middle">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/react/react-original.svg" alt="React" title="React" width="44" height="44" align="middle">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="44" height="44" align="middle">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/git/git-original.svg" alt="Git" title="Git" width="44" height="44" align="middle">&nbsp;&nbsp;
+</p>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kunal-shakya)
 [![Email](https://img.shields.io/badge/Email-kunalshakya9%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kunalshakya9@gmail.com)
 ![Open to work](https://img.shields.io/badge/Open_to_work-Immediate_joiner-2EA44F?style=for-the-badge)
