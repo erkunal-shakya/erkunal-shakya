@@ -29,6 +29,7 @@ Senior Magento 2 / Adobe Commerce developer from Gwalior, India, with 6+ years o
 
 - **AATBS, AcademicReview, Taylor Study Method, Wellness Institute:** a multi-site Magento 2 education platform with Moodle, Auth0 and Salesforce
 - **Sporter.com:** sports supplements store in the UAE
+- **Katzsdelicatessen.com:** online store of Katz's Delicatessen, New York
 - **Big-av.co.uk:** TV furniture store in the UK
 - **Zero20kids.com:** children's accessories store
 
