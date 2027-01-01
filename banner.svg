@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Kunal Shakya, Senior Magento 2 and Adobe Commerce Developer">
+<rect width="1200" height="300" rx="18" fill="#14181f"/>
+<g fill="none" stroke="#f26322" stroke-width="3" stroke-linejoin="round"><path d="M1010 62l74 43v88l-74 43-74-43v-88z" opacity=".9"/><path d="M1010 104l38 22v46l-38 22-38-22v-46z" opacity=".55"/><path d="M936 105l36 21M1084 105l-36 21M936 193l36-21M1084 193l-36-21M1010 62v42M1010 194v42" opacity=".35"/></g>
+<g font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<text x="70" y="128" font-size="62" font-weight="700" fill="#fff">Kunal Shakya</text>
+<text x="72" y="178" font-size="29" fill="#f58a58">Senior Magento 2 / Adobe Commerce Developer</text>
+<text x="72" y="222" font-size="23" fill="#aeb6c2">6+ years of custom modules, checkout, APIs and integrations</text>
+</g></svg>
