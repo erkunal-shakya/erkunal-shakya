@@ -1,8 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Kunal Shakya, Senior Magento 2 and Adobe Commerce Developer">
 <rect width="1200" height="300" rx="18" fill="#14181f"/>
-<g fill="none" stroke="#f26322" stroke-width="3" stroke-linejoin="round"><path d="M1010 62l74 43v88l-74 43-74-43v-88z" opacity=".9"/><path d="M1010 104l38 22v46l-38 22-38-22v-46z" opacity=".55"/><path d="M936 105l36 21M1084 105l-36 21M936 193l36-21M1084 193l-36-21M1010 62v42M1010 194v42" opacity=".35"/></g>
 <g font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
 <text x="70" y="128" font-size="62" font-weight="700" fill="#fff">Kunal Shakya</text>
 <text x="72" y="178" font-size="29" fill="#f58a58">Senior Magento 2 / Adobe Commerce Developer</text>
 <text x="72" y="222" font-size="23" fill="#aeb6c2">6+ years of custom modules, checkout, APIs and integrations</text>
-</g></svg>
+</g>
+<rect x="812" y="48" width="308" height="188" rx="12" fill="#1e242e" stroke="#37404e" stroke-width="2"/>
+<path d="M812 82h308" stroke="#37404e" stroke-width="2"/>
+<g fill="#4b5566"><circle cx="834" cy="65" r="5"/><circle cx="852" cy="65" r="5"/><circle cx="870" cy="65" r="5"/></g>
+<g font-family="ui-monospace,Consolas,Menlo,monospace" font-size="17" xml:space="preserve">
+<text x="834" y="113" fill="#8f99a8">&lt;?php</text>
+<text x="834" y="141"><tspan fill="#c792ea">interface</tspan><tspan fill="#ffcb6b"> Checkout</tspan></text>
+<text x="834" y="169" fill="#dfe5ee">{</text>
+<text x="854" y="197"><tspan fill="#c792ea">function</tspan><tspan fill="#82aaff"> save</tspan><tspan fill="#dfe5ee">();</tspan></text>
+<text x="834" y="221" fill="#dfe5ee">}</text>
+</g>
+<circle cx="1092" cy="206" r="54" fill="#f26322" stroke="#14181f" stroke-width="8"/>
+<g fill="none" stroke="#fff" stroke-width="5.500" stroke-linecap="round" stroke-linejoin="round"><path d="M1061 184h10l9 34h28l8-25h-42"/></g>
+<g fill="#fff"><circle cx="1084" cy="231" r="5"/><circle cx="1105" cy="231" r="5"/></g>
+</svg>
